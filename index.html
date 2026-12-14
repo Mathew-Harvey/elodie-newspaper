@@ -205,10 +205,10 @@ figcaption .credit{display:block;font-family:var(--sans);font-size:10.5px;letter
 .recipe-facts span{border:1px solid var(--rule);padding:3px 8px}
 
 /* word search */
-.ws-wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;align-items:start}
+.ws-wrap{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
 .ws{
   display:grid;grid-template-columns:repeat(10,1fr);border:3px solid var(--rule);background:#fbf7ec;
-  touch-action:none;user-select:none;-webkit-user-select:none;max-width:480px;width:100%;
+  touch-action:none;user-select:none;-webkit-user-select:none;max-width:none;width:100%;
 }
 .ws button{
   appearance:none;border:0;border-right:1px solid #8f8673;border-bottom:1px solid #8f8673;background:transparent;
@@ -221,8 +221,8 @@ figcaption .credit{display:block;font-family:var(--sans);font-size:10.5px;letter
 .ws button.found{background:var(--found)}
 .ws button.found.sel{background:var(--marker)}
 .ws button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-.wordlist{list-style:none;margin:0 0 12px;padding:0;columns:2;column-gap:16px}
-.wordlist li{font-family:var(--head);font-weight:700;font-size:18px;padding:3px 0;border-bottom:1px dotted #a59c88;break-inside:avoid}
+.wordlist{list-style:none;margin:0 0 12px;padding:0;columns:3;column-gap:16px}
+.wordlist li{font-family:var(--head);font-weight:700;font-size:18px;padding:3px 0;border-bottom:1px dotted #a59c88;break-inside:avoid;white-space:nowrap}
 .wordlist li.got{text-decoration:line-through;text-decoration-thickness:2px;color:#7c7465}
 .wordlist li.got::after{content:" \2713";color:var(--accent);text-decoration:none;display:inline-block;margin-left:4px}
 .ws-score{font-family:var(--sans);letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
