@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elodie's Epic News · Monday 14 December 2026</title>
+<meta name="description" content="Elodie's Epic News, Special Christmas Edition: a persuasive piece on Siberian forest cats, the elf's holiday diary, a comic, a ginger snaps recipe, a secret word search and a Christmas story.">
+<meta property="og:title" content="Elodie's Epic News">
+<meta property="og:description" content="Special Christmas Edition, Monday 14 December 2026. Written and drawn by Elodie.">
+<meta property="og:image" content="images/cat-photo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f3ecdc'/%3E%3Ctext x='32' y='48' font-family='Georgia,serif' font-size='46' font-weight='bold' text-anchor='middle' fill='%23111'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3ecdc;
+  --paper-dark:#e8dfc9;
+  --ink:#1b1915;
+  --ink-soft:#4a453b;
+  --rule:#2a261f;
+  --accent:#8b1a1a;
+  --marker:rgba(232,190,60,.55);
+  --found:rgba(214,160,40,.45);
+  --serif:'PT Serif',Georgia,'Times New Roman',serif;
+  --head:'Playfair Display',Georgia,serif;
+  --black:'UnifrakturMaguntia','Old English Text MT',serif;
+  --sans:'Oswald','Arial Narrow',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:#3b3a36 radial-gradient(circle at 50% 0,#56544d 0,#2f2e2a 70%) fixed;
+  color:var(--ink);
+  font-family:var(--serif);
+  font-size:17px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.sheet{
+  position:relative;
+  max-width:1180px;
+  margin:28px auto;
+  padding:26px 38px 40px;
+  background-color:var(--paper);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .17 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 50% 40%,rgba(255,255,255,.35),rgba(0,0,0,0) 70%),
+    linear-gradient(90deg,rgba(0,0,0,.05),rgba(0,0,0,0) 4%,rgba(0,0,0,0) 96%,rgba(0,0,0,.06));
+  box-shadow:0 2px 3px rgba(0,0,0,.25),0 18px 50px rgba(0,0,0,.45);
+}
+.sheet + .sheet{margin-top:36px}
+.sheet::after{ /* faint centre fold */
+  content:"";position:absolute;left:0;right:0;top:50%;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(0,0,0,.07),transparent);
+  pointer-events:none;
+}
+
+/* ---------- masthead ---------- */
+.topline{
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font-family:var(--sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);
+  padding-bottom:6px;
+}
+.masthead{
+  display:grid;grid-template-columns:170px 1fr 170px;align-items:center;gap:18px;
+  border-top:4px double var(--rule);
+  padding:10px 0 6px;
+}
+.masthead h1{
+  margin:0;text-align:center;font-family:var(--black);font-weight:400;
+  font-size:clamp(44px,8.6vw,108px);line-height:1;letter-spacing:.01em;
+  text-shadow:0 0 1px rgba(0,0,0,.35);
+}
+.ear{
+  border:1px solid var(--rule);padding:8px 10px;text-align:center;
+  font-family:var(--sans);font-size:12px;text-transform:uppercase;letter-spacing:.1em;line-height:1.35;
+}
+.ear b{display:block;font-family:var(--head);font-size:17px;text-transform:none;letter-spacing:0;margin:2px 0}
+.motto{text-align:center;font-style:italic;color:var(--ink-soft);font-size:14px;margin:2px 0 6px}
+.dateline{
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 16px;
+  border-top:1px solid var(--rule);border-bottom:3px double var(--rule);
+  padding:5px 2px;font-family:var(--sans);font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+}
+.dateline strong{font-weight:600}
+nav.sections{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:4px 0;
+  border-bottom:1px solid var(--rule);padding:6px 0;margin-bottom:20px;
+  font-family:var(--sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+}
+nav.sections a{color:var(--ink);text-decoration:none;padding:0 14px;border-left:1px solid #9a917f}
+nav.sections a:first-child{border-left:0}
+nav.sections a:hover{color:var(--accent)}
+
+/* folio strip for inner pages */
+.folio{
+  display:flex;justify-content:space-between;align-items:baseline;gap:10px;
+  border-bottom:3px double var(--rule);padding-bottom:4px;margin-bottom:18px;
+  font-family:var(--sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);
+}
+.folio .name{font-family:var(--black);font-size:26px;letter-spacing:0;text-transform:none;color:var(--ink)}
+
+/* ---------- type ---------- */
+.kicker{
+  display:inline-block;font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--paper);background:var(--ink);padding:2px 8px;margin-bottom:8px;
+}
+.section-head{
+  font-family:var(--sans);font-weight:600;font-size:14px;letter-spacing:.22em;text-transform:uppercase;
+  border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);padding:4px 0;margin:0 0 14px;
+}
+h2.headline{
+  font-family:var(--head);font-weight:900;line-height:1.04;margin:0 0 10px;
+  font-size:clamp(30px,4.4vw,54px);letter-spacing:-.01em;
+}
+h2.headline.mid{font-size:clamp(26px,3.2vw,38px)}
+h3.headline{font-family:var(--head);font-weight:900;font-size:clamp(22px,2.4vw,28px);line-height:1.1;margin:0 0 8px}
+.deck{font-family:var(--head);font-style:italic;font-weight:700;font-size:clamp(17px,1.7vw,21px);line-height:1.3;color:var(--ink-soft);margin:0 0 10px}
+.byline{
+  font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+  border-top:1px solid #a59c88;border-bottom:1px solid #a59c88;padding:4px 0;margin:0 0 14px;color:var(--ink-soft)
+}
+.byline b{color:var(--ink);font-weight:600}
+.cols{column-gap:26px;column-rule:1px solid #b3aa95}
+.cols-2{column-count:2}
+.cols-3{column-count:3}
+.cols p{margin:0 0 .8em;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+p.lead::first-letter{
+  font-family:var(--head);font-weight:900;float:left;font-size:4.1em;line-height:.82;
+  padding:6px 8px 0 0;color:var(--ink);
+}
+.shout{font-family:var(--head);font-weight:900;letter-spacing:.04em}
+figure{margin:0 0 16px}
+figure img{display:block;width:100%;height:auto;border:1px solid #3a352c}
+.photo img{filter:grayscale(1) contrast(1.08) brightness(1.02) sepia(.12)}
+.photo{position:relative}
+.photo .screen{position:relative;overflow:hidden}
+.photo .screen::after{ /* halftone dots */
+  content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.28;
+  background-image:radial-gradient(circle,rgba(0,0,0,.55) .7px,transparent 1.2px);background-size:3px 3px;
+}
+figcaption{
+  font-family:var(--serif);font-size:13.5px;line-height:1.4;color:var(--ink-soft);
+  border-bottom:1px solid #a59c88;padding:6px 0 7px;
+}
+figcaption .credit{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;margin-top:2px;color:#6b6455}
+.drawing img{background:#fbf7ec}
+.box{border:2px solid var(--rule);padding:12px 14px;margin-bottom:18px;background:rgba(255,255,255,.18)}
+.box.double{border:4px double var(--rule)}
+.box h4{
+  margin:-12px -14px 10px;padding:5px 14px;background:var(--ink);color:var(--paper);
+  font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;
+}
+.hr{border:0;border-top:1px solid var(--rule);margin:22px 0}
+.hr.thick{border-top:3px double var(--rule)}
+
+/* ---------- layout grids ---------- */
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:0 28px}
+.span-8{grid-column:span 8}.span-4{grid-column:span 4}.span-7{grid-column:span 7}
+.span-5{grid-column:span 5}.span-6{grid-column:span 6}.span-12{grid-column:span 12}
+.ruled-left{border-left:1px solid var(--rule);padding-left:26px;margin-left:-1px}
+
+/* in today's news */
+.index-list{list-style:none;margin:0;padding:0}
+.index-list li{display:flex;align-items:baseline;gap:8px;padding:7px 0;border-bottom:1px dotted #8f8673}
+.index-list li:last-child{border-bottom:0}
+.index-list a{color:var(--ink);text-decoration:none;font-family:var(--head);font-weight:700;font-size:17px}
+.index-list a:hover{color:var(--accent)}
+.index-list .pg{margin-left:auto;font-family:var(--sans);font-size:12px;letter-spacing:.12em;color:var(--ink-soft);white-space:nowrap}
+.index-intro{font-style:italic;margin:0 0 4px}
+.index-intro a{color:var(--ink)}
+.elf-intro{font-size:18.5px;text-align:justify}
+
+/* elf diary */
+.diary{list-style:none;margin:0;padding:0;counter-reset:d}
+.diary li{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid #b3aa95}
+.diary li:last-child{border-bottom:0}
+.diary .day{
+  font-family:var(--sans);text-transform:uppercase;letter-spacing:.12em;font-size:11px;text-align:center;
+  border:1px solid var(--rule);padding:4px 2px;line-height:1.1;align-self:start;
+}
+.diary .day b{display:block;font-family:var(--head);font-size:28px;letter-spacing:0;line-height:1}
+
+/* comic transcript */
+.transcript{list-style:none;padding:0;margin:0;font-size:15px;counter-reset:p}
+.transcript li{counter-increment:p;padding:5px 0 5px 34px;position:relative;border-bottom:1px dotted #a59c88}
+.transcript li::before{
+  content:counter(p);position:absolute;left:0;top:6px;width:22px;height:22px;border:1px solid var(--rule);border-radius:50%;
+  font-family:var(--sans);font-size:12px;text-align:center;line-height:20px;
+}
+
+/* recipe */
+.ingredients{columns:2;column-gap:22px;margin:0;padding:0;list-style:none;font-size:15.5px}
+.ingredients li{break-inside:avoid;padding:4px 0 4px 16px;position:relative;border-bottom:1px dotted #a59c88}
+.ingredients li::before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;background:var(--ink);transform:rotate(45deg)}
+.method{margin:0;padding:0;list-style:none;counter-reset:m}
+.method li{counter-increment:m;position:relative;padding:0 0 10px 40px;text-align:justify}
+.method li::before{
+  content:counter(m);position:absolute;left:0;top:-2px;font-family:var(--head);font-weight:900;font-size:26px;line-height:1;
+  width:30px;text-align:center;border-right:2px solid var(--rule);
+}
+.recipe-facts{display:flex;flex-wrap:wrap;gap:8px 20px;font-family:var(--sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px}
+.recipe-facts span{border:1px solid var(--rule);padding:3px 8px}
+
+/* word search */
+.ws-wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;align-items:start}
+.ws{
+  display:grid;grid-template-columns:repeat(10,1fr);border:3px solid var(--rule);background:#fbf7ec;
+  touch-action:none;user-select:none;-webkit-user-select:none;max-width:480px;width:100%;
+}
+.ws button{
+  appearance:none;border:0;border-right:1px solid #8f8673;border-bottom:1px solid #8f8673;background:transparent;
+  aspect-ratio:1;font:700 clamp(15px,2.2vw,22px)/1 var(--head);color:var(--ink);cursor:pointer;padding:0;
+  display:flex;align-items:center;justify-content:center;transition:background .12s;
+}
+.ws button:nth-child(10n){border-right:0}
+.ws button:nth-last-child(-n+10){border-bottom:0}
+.ws button.sel{background:var(--marker)}
+.ws button.found{background:var(--found)}
+.ws button.found.sel{background:var(--marker)}
+.ws button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.wordlist{list-style:none;margin:0 0 12px;padding:0;columns:2;column-gap:16px}
+.wordlist li{font-family:var(--head);font-weight:700;font-size:18px;padding:3px 0;border-bottom:1px dotted #a59c88;break-inside:avoid}
+.wordlist li.got{text-decoration:line-through;text-decoration-thickness:2px;color:#7c7465}
+.wordlist li.got::after{content:" \2713";color:var(--accent);text-decoration:none;display:inline-block;margin-left:4px}
+.ws-score{font-family:var(--sans);letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
+.ws-help{font-size:14px;color:var(--ink-soft);font-style:italic;margin:0 0 12px}
+.btn{
+  font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;background:transparent;color:var(--ink);
+  border:1px solid var(--rule);padding:7px 12px;cursor:pointer;margin:0 6px 6px 0;
+}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.ws-done{display:none;border:2px solid var(--accent);color:var(--accent);padding:8px 10px;font-family:var(--head);font-weight:900;font-size:19px;text-align:center;margin-top:8px}
+.ws-done.show{display:block}
+
+/* story */
+.story-end{
+  text-align:center;font-family:var(--head);font-weight:900;font-style:italic;font-size:clamp(20px,2.4vw,26px);
+  margin:10px 0 0;padding-top:10px;border-top:1px solid #a59c88;column-span:all;
+}
+.story-end .shout{font-style:normal}
+.endmark{text-align:center;letter-spacing:.6em;margin-top:8px;color:var(--ink-soft)}
+
+/* archive */
+.archive{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.archive a{display:block;text-decoration:none;color:var(--ink)}
+.archive img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid #3a352c;box-shadow:2px 3px 0 rgba(0,0,0,.12);transition:transform .15s}
+.archive a:hover img{transform:rotate(-1deg) scale(1.02)}
+.archive span{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-top:6px;text-align:center}
+
+footer.colophon{
+  margin-top:26px;border-top:3px double var(--rule);padding-top:10px;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;
+  font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)
+}
+.back{color:var(--ink)}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .sheet{margin:16px 10px;padding:20px 22px 30px}
+  .masthead{grid-template-columns:1fr}
+  .ear{display:none}
+  .span-8,.span-4,.span-7,.span-5,.span-6{grid-column:span 12}
+  .ruled-left{border-left:0;padding-left:0;margin-left:0;border-top:3px double var(--rule);padding-top:18px;margin-top:8px}
+  .cols-3{column-count:2}
+  .archive{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .sheet{margin:0;padding:14px 14px 24px;box-shadow:none}
+  .sheet + .sheet{margin-top:0;border-top:6px solid #2f2e2a}
+  .topline{justify-content:center;text-align:center;font-size:10.5px}
+  .topline span:nth-child(3){display:none}
+  .dateline{justify-content:center;text-align:center;font-size:11px}
+  .dateline span.opt{display:none}
+  nav.sections{font-size:11.5px}
+  nav.sections a{padding:0 9px}
+  .cols-2,.cols-3{column-count:1}
+  .ws-wrap{grid-template-columns:1fr}
+  .ws{max-width:none}
+  .ingredients{columns:1}
+  .archive{grid-template-columns:repeat(2,1fr)}
+  .folio .name{font-size:21px}
+  .folio .opt{display:none}
+}
+@media print{
+  body{background:none}
+  .sheet{box-shadow:none;margin:0;max-width:none}
+  .btn,nav.sections{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ======================= PAGE 1 ======================= -->
+<article class="sheet" id="front">
+  <div class="topline">
+    <span>Special Christmas Edition</span>
+    <span>Written, drawn and edited by Elodie</span>
+    <span>Five pages of news, art and puzzles</span>
+  </div>
+
+  <header class="masthead">
+    <div class="ear">Inside today<b>A secret word search</b>Can you find all ten?</div>
+    <h1>Elodie's Epic News</h1>
+    <div class="ear">Price<b>One ginger snap</b>Recipe on page 2</div>
+  </header>
+  <p class="motto">Persuasive pieces, delicious recipes, secret puzzles and surprising comics</p>
+
+  <div class="dateline">
+    <span><strong>Vol. I</strong> · No. 1</span>
+    <span><strong>Monday, 14 December 2026</strong></span>
+    <span class="opt">Australian Edition</span>
+  </div>
+
+  <nav class="sections" aria-label="Sections">
+    <a href="#lead">Front Page</a>
+    <a href="#elf">Traditions</a>
+    <a href="#comic">Comics</a>
+    <a href="#recipe">Food</a>
+    <a href="#puzzles">Puzzles</a>
+    <a href="#story">Fiction</a>
+    <a href="#archive">Archive</a>
+  </nav>
+
+  <div class="grid">
+    <section class="span-8" id="lead">
+      <span class="kicker">Persuasive</span>
+      <h2 class="headline">Have You Ever Wanted a Siberian Forest Cat?</h2>
+      <p class="deck">Hypoallergenic, super loyal, very cuddly, and it loves WATER. The case for the perfect pet for any type of person.</p>
+      <p class="byline">By <b>Elodie</b>, Chief Reporter</p>
+
+      <figure class="photo">
+        <div class="screen"><img src="images/cat-photo.jpg" width="1400" height="1859" alt="A long-haired tabby cat with a fluffy tail curled up on a bed, looking at the camera."></div>
+        <figcaption>Fluffy, loyal and very cuddly: a long-haired tabby takes it easy on the bed.<span class="credit">Photograph: Elodie's Epic News</span></figcaption>
+      </figure>
+
+      <div class="cols cols-2">
+        <p class="lead">Have you ever wanted a Siberian forest cat? Then you're in luck, there are lots in Australia!</p>
+        <p><b>Firstly,</b> if you are allergic, then this kitten is hypoallergenic, but at first you will have the sniffles.</p>
+        <p><b>Secondly,</b> this cat is super loyal and cuddly, but if it needs space, give it space.</p>
+        <p><b>Finally,</b> cats are well known for their hugs and snuggles, but this cat loves <span class="shout">WATER!</span></p>
+        <p><b>In conclusion,</b> this cat would be good for any type of person: big, small, boy or girl.</p>
+      </div>
+    </section>
+
+    <aside class="span-4 ruled-left">
+      <div class="box double" id="todays-news">
+        <h4>In Today's News</h4>
+        <p class="index-intro">There will be:</p>
+        <ul class="index-list">
+          <li><a href="#lead">An interesting persuasive</a><span class="pg">Page 1</span></li>
+          <li><a href="#recipe">A delicious recipe</a><span class="pg">Page 2</span></li>
+          <li><a href="#puzzles">A secret word search</a><span class="pg">Page 3</span></li>
+          <li><a href="#comic">A surprising comic</a><span class="pg">Page 2</span></li>
+        </ul>
+        <p class="index-intro" style="margin:10px 0 0">Also inside: <a href="#elf">A Holiday for an Elf</a> (page 2) and <a href="#story">Madison's Magnificent Christmas Adventure</a> (page 3).</p>
+      </div>
+
+      <figure class="drawing">
+        <img src="images/cat-drawing.jpg" width="710" height="1122" alt="Elodie's pencil drawing of a wide-eyed kitten sitting up, with a curled tail." loading="lazy">
+        <figcaption>Big eyes, soft paws and a curly tail: the front-page kitten, drawn in pencil.<span class="credit">Illustration: Elodie</span></figcaption>
+      </figure>
+
+      <div class="box">
+        <h4>Cat Facts at a Glance</h4>
+        <ul class="index-list">
+          <li><span>Allergies</span><span class="pg">Hypoallergenic</span></li>
+          <li><span>Loyalty</span><span class="pg">Super loyal</span></li>
+          <li><span>Cuddles</span><span class="pg">Lots</span></li>
+          <li><span>Water</span><span class="pg">Loves it</span></li>
+          <li><span>Good for</span><span class="pg">Anyone</span></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="colophon">
+    <span>Inside: the elf's holiday, page 2</span>
+    <span>Elodie's Epic News · Page 1</span>
+  </footer>
+</article>
+
+<!-- ======================= PAGE 2 ======================= -->
+<article class="sheet" id="page2">
+  <div class="folio"><span>Page 2</span><span class="name">Elodie's Epic News</span><span class="opt">Monday, 14 December 2026</span></div>
+  <h3 class="section-head">Holiday Traditions</h3>
+
+  <section id="elf">
+    <div class="grid">
+      <div class="span-7">
+        <span class="kicker">Traditions</span>
+        <h2 class="headline">A Holiday for an Elf</h2>
+        <p class="deck">Glitter, snowmen, sticky tape and dirty socks: four days of mischief from the elf on the shelf.</p>
+        <p class="byline">By <b>Elodie</b>, Holiday Correspondent</p>
+        <figure class="photo">
+          <div class="screen"><img src="images/elf-photo.jpg" width="1600" height="699" alt="A red and white elf on the shelf doll draped over the top of a round wooden mirror, peeking out between green leaves." loading="lazy"></div>
+          <figcaption>Caught hanging around: the elf drapes himself over the mirror, peeking out from behind the leaves.<span class="credit">Photograph: Elodie's Epic News</span></figcaption>
+        </figure>
+        <p class="lead elf-intro">I love Christmas traditions, but one of my favourites is the Elf on the Shelf! Since the start of Christmas my elf (named Oakley) has been busy, and I will tell you all of it up to day four!</p>
+      </div>
+
+      <aside class="span-5 ruled-left">
+        <div class="box double">
+          <h4>The Elf Diary</h4>
+          <ol class="diary">
+            <li><span class="day">Day<b>1</b></span><span>He made his ornament from glitter and snowflakes.</span></li>
+            <li><span class="day">Day<b>2</b></span><span>He made himself into a snowman.</span></li>
+            <li><span class="day">Day<b>3</b></span><span>He taped up my door and hung on a piece.</span></li>
+            <li><span class="day">Day<b>4</b></span><span>He got my dirty socks and wore them, plus gave me new ones!</span></li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <hr class="hr thick">
+
+  <div class="grid">
+    <section class="span-6" id="comic">
+      <h3 class="section-head">Comics</h3>
+      <span class="kicker">Comic Strip</span>
+      <h3 class="headline">Holiday for an Elf</h3>
+      <p class="byline">Written and drawn by <b>Elodie</b></p>
+      <figure class="drawing">
+        <img src="images/comic.jpg" width="1000" height="2094" alt="Elodie's eight-panel pencil comic, Holiday for an Elf, showing the elf's adventures around the house." loading="lazy">
+        <figcaption>The original eight-panel strip, drawn in pencil.<span class="credit">Comic: Elodie</span></figcaption>
+      </figure>
+      <div class="box">
+        <h4>What the Elf Said</h4>
+        <ol class="transcript">
+          <li>"Welcome back, Elodie!"</li>
+          <li>"Tehe!"</li>
+          <li>"Santa asked me to hang around."</li>
+          <li>"Weee!"</li>
+          <li>"I'm Frosty the Snowman!"</li>
+          <li>"It's cool in here."</li>
+          <li>"Let's get your jingle toes on!"</li>
+          <li>"I'm the king of the world!"</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="span-6 ruled-left" id="recipe">
+      <h3 class="section-head">Food &amp; Baking</h3>
+      <span class="kicker">Recipe</span>
+      <h2 class="headline mid">Ginger Snaps</h2>
+      <p class="deck">These easy homemade ginger snap cookies are thin and crispy, and rolled in sparkly coarse sugar for the perfect crunchy texture.</p>
+      <p class="byline">Recipe by <b>Elodie</b>, Food Editor</p>
+      <div class="recipe-facts"><span>Oven 175 to 190°C</span><span>Bake 8 to 10 min</span><span>Cool 5 min</span></div>
+
+      <div class="box">
+        <h4>Ingredients</h4>
+        <ul class="ingredients">
+          <li>2 cups of plain flour</li>
+          <li>2 teaspoons baking soda</li>
+          <li>1 teaspoon of ground ginger</li>
+          <li>1 teaspoon of ground cinnamon</li>
+          <li>¼ to ½ teaspoon of salt</li>
+          <li>¾ cup soft butter</li>
+          <li>1 cup sugar</li>
+          <li>¼ cup molasses</li>
+          <li>1 large egg</li>
+          <li>⅓ to ½ cup of extra sugar, for rolling</li>
+        </ul>
+      </div>
+
+      <h3 class="headline" style="font-size:22px">Instructions</h3>
+      <ol class="method">
+        <li>Preheat your oven to 175°C to 190°C and line baking trays with baking paper.</li>
+        <li>Beat softened butter or oil, sugar, molasses and egg together till smooth.</li>
+        <li>In a separate bowl, stir together the flour, baking soda, ginger, cinnamon and salt.</li>
+        <li>Stir the dry ingredients into the wet mixture until just combined. Don't over mix!</li>
+        <li>Scoop and roll one tablespoon of dough into a ball, then roll each ball in the extra sugar.</li>
+        <li>Space the balls about five centimetres apart on the trays. Bake for 8 to 10 minutes for softer and chewier centres.</li>
+        <li>Let them cool for 5 minutes so they firm up.</li>
+      </ol>
+    </section>
+  </div>
+
+  <footer class="colophon">
+    <span>Elodie's Epic News · Page 2</span>
+    <span>Puzzles and fiction overleaf</span>
+  </footer>
+</article>
+
+<!-- ======================= PAGE 4 ======================= -->
+<article class="sheet" id="page3">
+  <div class="folio"><span>Page 3</span><span class="name">Elodie's Epic News</span><span class="opt">Monday, 14 December 2026</span></div>
+
+  <div class="grid">
+    <section class="span-5" id="puzzles">
+      <h3 class="section-head">Puzzles</h3>
+      <span class="kicker">Secret Word Search</span>
+      <h2 class="headline mid">Animal Hunt</h2>
+      <p class="byline">Set by <b>Elodie</b>, Puzzle Editor</p>
+      <p class="ws-help">Ten animals are hiding in the grid, across, down and even backwards. Tap the first letter of a word, then its last letter (or drag across it) to circle it.</p>
+      <div class="ws-wrap">
+        <div class="ws" id="ws" role="grid" aria-label="Word search grid, 10 by 10"></div>
+        <div>
+          <p class="ws-score" id="ws-score">Found 0 of 10</p>
+          <ul class="wordlist" id="wordlist"></ul>
+          <button class="btn" id="ws-reveal" type="button">Show answers</button>
+          <button class="btn" id="ws-reset" type="button">Start again</button>
+          <div class="ws-done" id="ws-done">You found them all. Epic!</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="span-7 ruled-left" id="story">
+      <h3 class="section-head">Fiction</h3>
+      <span class="kicker">A Christmas Story</span>
+      <h2 class="headline">Madison's Magnificent Christmas Adventure</h2>
+      <p class="deck">A girl, a holiday on her own, and an unexpected stop at the North Pole.</p>
+      <p class="byline">By <b>Elodie</b>, Fiction Editor</p>
+      <div class="cols cols-2">
+        <p class="lead">On Christmas Eve, a little girl called Madison was allowed to go on one holiday on her own, so she wanted to go to Australia! On her way she flew past many amazing countries like Japan and New Zealand.</p>
+        <p>Unfortunately, she got stuck in the North Pole! For some kids this was a dream, but Madi was in a tank top and shorts, not snow clothes, and she definitely was not prepared for this. But surprisingly, as soon as she entered Santa's Village, her clothes changed by themselves. It was mesmerising!</p>
+        <p>In the end, Santa found her crying in the snow and said he could help her home. In less than a blink of an eye she was home, all snug in her bed. As he was flying away, she heard him yell as he drove out of sight:</p>
+        <p class="story-end">"Merry Christmas to all, and to all a <span class="shout">GOOOD</span> night!"</p>
+      </div>
+      <p class="endmark">❄ ❄ ❄</p>
+    </section>
+  </div>
+
+  <hr class="hr thick">
+
+  <section id="archive">
+    <h3 class="section-head">From the Archive: The Original Handwritten Edition</h3>
+    <p style="margin:0 0 14px;font-style:italic;color:var(--ink-soft)">Every page of this newspaper started life in pencil. Tap a page to see the original.</p>
+    <div class="archive">
+      <a href="images/page-1.jpg"><img src="images/page-1.jpg" alt="Original handwritten front page of Elodie's Epic News" loading="lazy"><span>Front page</span></a>
+      <a href="images/page-2.jpg"><img src="images/page-2.jpg" alt="Original handwritten page: A Holiday for an Elf and the Ginger Snaps recipe" loading="lazy"><span>Elf &amp; recipe</span></a>
+      <a href="images/page-3.jpg"><img src="images/page-3.jpg" alt="Original handwritten page: the word search and recipe instructions" loading="lazy"><span>Word search</span></a>
+      <a href="images/page-4.jpg"><img src="images/page-4.jpg" alt="Original pencil comic: Holiday for an Elf" loading="lazy"><span>Comic</span></a>
+      <a href="images/page-5.jpg"><img src="images/page-5.jpg" alt="Original handwritten story: Madison's Magnificent Christmas Adventure" loading="lazy"><span>Story</span></a>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    <span>© 2026 Elodie's Epic News. Written, drawn and edited by Elodie.</span>
+    <a class="back" href="#front">Back to the front page ↑</a>
+  </footer>
+</article>
+
+<script>
+(function(){
+  var GRID = [
+    "PCHEETAHAL",
+    "TAPJDRADII",
+    "ITELOOIRGO",
+    "GIRAFFEALN",
+    "EYXADNAPHJ",
+    "REDYOPROGK",
+    "KKOMGMEEML",
+    "ONGGORILLA",
+    "MOOOPFAJCA",
+    "AMRPFBGACC"
+  ];
+  var WORDS = ["CAT","DOG","LION","CHEETAH","MONKEY","GIRAFFE","TIGER","PANDA","LEOPARD","GORILLA"];
+  var N = 10, el = document.getElementById('ws'), list = document.getElementById('wordlist');
+  var cells = [], found = {}, start = null, dragging = false, moved = false;
+
+  // locate each word (all 8 directions)
+  var DIRS = [[0,1],[1,0],[0,-1],[-1,0],[1,1],[-1,-1],[1,-1],[-1,1]];
+  function locate(w){
+    for (var r=0;r<N;r++) for (var c=0;c<N;c++) for (var d=0;d<8;d++){
+      var ok=true, path=[];
+      for (var i=0;i<w.length;i++){
+        var rr=r+DIRS[d][0]*i, cc=c+DIRS[d][1]*i;
+        if (rr<0||cc<0||rr>=N||cc>=N||GRID[rr][cc]!==w[i]){ok=false;break}
+        path.push(rr*N+cc);
+      }
+      if (ok) return path;
+    }
+    return null;
+  }
+  var ANS = {}; WORDS.forEach(function(w){ ANS[w]=locate(w); });
+
+  for (var r=0;r<N;r++) for (var c=0;c<N;c++){
+    var b=document.createElement('button');
+    b.type='button'; b.textContent=GRID[r][c]; b.dataset.i=r*N+c;
+    b.setAttribute('aria-label','Row '+(r+1)+', column '+(c+1)+': '+GRID[r][c]);
+    el.appendChild(b); cells.push(b);
+  }
+  WORDS.forEach(function(w){
+    var li=document.createElement('li'); li.textContent=w.charAt(0)+w.slice(1).toLowerCase(); li.id='w-'+w; list.appendChild(li);
+  });
+
+  function line(a,b){
+    var r1=Math.floor(a/N),c1=a%N,r2=Math.floor(b/N),c2=b%N,dr=r2-r1,dc=c2-c1;
+    if (!(dr===0||dc===0||Math.abs(dr)===Math.abs(dc))) return null;
+    var n=Math.max(Math.abs(dr),Math.abs(dc)), sr=Math.sign(dr), sc=Math.sign(dc), p=[];
+    for (var i=0;i<=n;i++) p.push((r1+sr*i)*N+(c1+sc*i));
+    return p;
+  }
+  function clearSel(){ cells.forEach(function(x){x.classList.remove('sel')}); }
+  function showSel(p){ clearSel(); (p||[]).forEach(function(i){cells[i].classList.add('sel')}); }
+  function check(p){
+    if (!p) return false;
+    var s=p.map(function(i){return GRID[Math.floor(i/N)][i%N]}).join(''), r=s.split('').reverse().join('');
+    var w = WORDS.indexOf(s)>-1 ? s : (WORDS.indexOf(r)>-1 ? r : null);
+    if (!w || found[w]) return false;
+    mark(w,p); return true;
+  }
+  function mark(w,path){
+    found[w]=true;
+    (path||ANS[w]).forEach(function(i){cells[i].classList.add('found')});
+    document.getElementById('w-'+w).classList.add('got');
+    var n=Object.keys(found).length;
+    document.getElementById('ws-score').textContent='Found '+n+' of '+WORDS.length;
+    if (n===WORDS.length) document.getElementById('ws-done').classList.add('show');
+  }
+  function cellAt(x,y){ var t=document.elementFromPoint(x,y); return (t&&t.parentNode===el)?+t.dataset.i:null; }
+
+  el.addEventListener('pointerdown',function(e){
+    var i=cellAt(e.clientX,e.clientY); if(i===null) return;
+    e.preventDefault();
+    if (start!==null && start!==i){ // second tap completes a selection
+      var p=line(start,i); showSel(p); check(p);
+      setTimeout(clearSel,250); start=null; return;
+    }
+    start=i; dragging=true; moved=false; showSel([i]);
+  });
+  el.addEventListener('pointermove',function(e){
+    if(!dragging||start===null) return;
+    var i=cellAt(e.clientX,e.clientY); if(i===null) return;
+    if(i!==start) moved=true;
+    showSel(line(start,i)||[start]);
+  });
+  window.addEventListener('pointerup',function(e){
+    if(!dragging) return; dragging=false;
+    if(!moved) return; // single tap: wait for the second tap
+    var i=cellAt(e.clientX,e.clientY);
+    if(i!==null){ var p=line(start,i); check(p); }
+    setTimeout(clearSel,250); start=null;
+  });
+  // keyboard: Enter/Space acts like a tap
+  el.addEventListener('keydown',function(e){
+    if(e.key!=='Enter'&&e.key!==' ') return;
+    var i=+e.target.dataset.i; if(isNaN(i)) return; e.preventDefault();
+    if(start===null){ start=i; showSel([i]); }
+    else { var p=line(start,i); showSel(p); check(p); setTimeout(clearSel,250); start=null; }
+  });
+  document.getElementById('ws-reveal').addEventListener('click',function(){ WORDS.forEach(function(w){ if(!found[w]) mark(w); }); });
+  document.getElementById('ws-reset').addEventListener('click',function(){
+    found={}; start=null; clearSel();
+    cells.forEach(function(x){x.classList.remove('found')});
+    Array.prototype.forEach.call(list.children,function(li){li.classList.remove('got')});
+    document.getElementById('ws-score').textContent='Found 0 of '+WORDS.length;
+    document.getElementById('ws-done').classList.remove('show');
+  });
+  window.__wsAnswers = ANS;
+})();
+</script>
+</body>
+</html>
